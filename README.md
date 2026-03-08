@@ -48,6 +48,16 @@ scripts/    Helper scripts and tooling
 - Add or update tests when appropriate
 - Use clear commit messages
 
+## Label management
+
+This template includes a structured label strategy in [`docs/labels.md`](./docs/labels.md) and a sync source in [`.github/labels.yml`](./.github/labels.yml).
+
+To apply the label set to a repository:
+
+```bash
+./scripts/sync-labels.sh owner/repo
+```
+
 ## Roadmap
 
 - [ ] Define core scope

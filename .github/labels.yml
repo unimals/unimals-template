@@ -1,0 +1,73 @@
+- name: type/bug
+  color: "d73a4a"
+  description: Defect, regression, or broken behavior
+- name: type/feature
+  color: "1d76db"
+  description: New feature or product capability
+- name: type/enhancement
+  color: "a2eeef"
+  description: Improvement to an existing capability
+- name: type/docs
+  color: "0075ca"
+  description: Documentation-only work
+- name: type/chore
+  color: "c5def5"
+  description: Maintenance, cleanup, tooling, or internal work
+- name: type/question
+  color: "d876e3"
+  description: Clarification or request for information
+
+- name: priority/blocker
+  color: "b60205"
+  description: Must be resolved before release or critical milestone
+- name: priority/major
+  color: "fbca04"
+  description: Important default priority
+- name: priority/minor
+  color: "0e8a16"
+  description: Nice-to-have or non-urgent work
+
+- name: status/triage
+  color: "ededed"
+  description: Needs initial review
+- name: status/ready
+  color: "c2e0c6"
+  description: Ready for implementation
+- name: status/in-progress
+  color: "0052cc"
+  description: Actively being worked on
+- name: status/blocked
+  color: "5319e7"
+  description: Waiting on dependency or decision
+- name: status/review
+  color: "bfdadc"
+  description: Awaiting review or validation
+
+- name: doc-needed
+  color: "f9d0c4"
+  description: Documentation updates are required
+- name: doc-not-needed
+  color: "cfd3d7"
+  description: No documentation changes needed
+- name: doc-included
+  color: "0e8a16"
+  description: Required documentation changes are already included
+- name: doc-label-missing
+  color: "b60205"
+  description: PR is missing a valid documentation state
+
+- name: good first issue
+  color: "7057ff"
+  description: Good for newcomers
+- name: help wanted
+  color: "008672"
+  description: Extra attention is needed
+- name: duplicate
+  color: "cfd3d7"
+  description: This issue or pull request already exists
+- name: invalid
+  color: "e4e669"
+  description: This does not seem right
+- name: wontfix
+  color: "ffffff"
+  description: This will not be worked on
